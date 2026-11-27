@@ -1,0 +1,126 @@
+{
+  "resumes": [
+    {
+      "fullName": "Arun Kumar",
+      "location": " Kochi, Kerala",
+      "job": "Frontend Developer",
+      "email": "arun.kumar@example.com",
+      "phone": " 9876543210",
+      "linkedin": "linkedin.com/in/arunkumar",
+      "github": " github.com/arunkumar",
+      "degree": "B.Tech Computer Science",
+      "college": " Model Engineering College",
+      "year": "2026",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Responsive Design",
+        "Tailwind CSS",
+        "Bootstrap",
+        "DOM Manipulation",
+        "Cross Browser Compatibility",
+        "Git"
+      ],
+      "summary": "Creative frontend developer with expertise in building responsive and user-friendly web interfaces using HTML, CSS, JavaScript, and modern frameworks. Passionate about creating engaging user experiences and optimizing web performance.",
+      "id": 1
+    },
+    {
+      "fullName": " Anjali Menon",
+      "location": "Thrissur, Kerala",
+      "job": "Full Stack Developer",
+      "email": "anjali.menon@example.com",
+      "phone": "9876543211",
+      "linkedin": "linkedin.com/in/anjalimenon",
+      "github": " github.com/anjalimenon",
+      "degree": "BCA",
+      "college": " St. Thomas College",
+      "year": "2025",
+      "skills": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "HTML",
+        "CSS",
+        "REST APIs",
+        "Git",
+        "Deployment"
+      ],
+      "summary": "Full stack developer with hands-on experience in developing end-to-end web applications using both frontend and backend technologies. Adept at building scalable systems and delivering high-quality solutions.",
+      "id": 2
+    },
+    {
+      "fullName": "Sneha Thomas",
+      "location": "Calicut, Kerala",
+      "job": "UI/UX Designer",
+      "email": " sneha.thomas@example.com",
+      "phone": "9876543213",
+      "linkedin": "linkedin.com/in/snehathomas",
+      "github": "github.com/snehathomas",
+      "degree": "B.Des",
+      "college": " National Institute of Design",
+      "year": "2025",
+      "skills": [
+        "Figma",
+        "Adobe XD",
+        "Wireframing",
+        "Prototyping",
+        "User Research",
+        "Usability Testing",
+        "Interaction Design",
+        "Design Systems",
+        "Typography",
+        "Color Theory"
+      ],
+      "summary": "UI/UX designer focused on creating intuitive and visually appealing user experiences. Skilled in wireframing, prototyping, and user-centered design to improve product usability.",
+      "id": 4
+    }
+  ],
+  "downloads": [
+    {
+      "timeStamp": "25/11/2026,17:32:08",
+      "resumeImg": "https://res.cloudinary.com/m7ptsufy/image/upload/v1795608119/ywpon0hhbnuex7z0mljl.png",
+      "resumeId": 1,
+      "jobRole": "Frontend Developer",
+      "id": 1
+    },
+    {
+      "timeStamp": "25/11/2026,17:32:10",
+      "resumeImg": "https://res.cloudinary.com/m7ptsufy/image/upload/v1795608120/sxxe1l0puf2tgftplzvx.png",
+      "resumeId": 1,
+      "jobRole": "Frontend Developer",
+      "id": 2
+    },
+    {
+      "timeStamp": "25/11/2026,17:32:11",
+      "resumeImg": "https://res.cloudinary.com/m7ptsufy/image/upload/v1795608122/agygemhldz8w4hnotufj.png",
+      "resumeId": 1,
+      "jobRole": "Frontend Developer",
+      "id": 3
+    },
+    {
+      "timeStamp": "25/11/2026,17:32:18",
+      "resumeImg": "https://res.cloudinary.com/m7ptsufy/image/upload/v1795608134/x6nfxzwtrnrlymp5pauk.png",
+      "resumeId": 1,
+      "jobRole": "Frontend Developer",
+      "id": 4
+    },
+    {
+      "timeStamp": "26/11/2026,15:50:26",
+      "resumeImg": "https://res.cloudinary.com/m7ptsufy/image/upload/v1795688425/p3jap7hsqpq6uzj5gnsk.png",
+      "resumeId": 4,
+      "jobRole": "UI/UX Designer",
+      "id": 5
+    },
+    {
+      "timeStamp": "26/11/2026,16:45:20",
+      "resumeImg": "https://res.cloudinary.com/m7ptsufy/image/upload/v1795691716/qfmed4b3wuvobbcaooyh.png",
+      "resumeId": 2,
+      "jobRole": "Full Stack Developer",
+      "id": 6
+    }
+  ]
+}
